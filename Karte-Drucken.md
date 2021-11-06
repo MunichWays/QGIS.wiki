@@ -12,12 +12,14 @@
 * es öffnet sich ein neues Fenster für die Layout Gestaltung
 
 ## Layout für Druck Gestalten
-* Menü "Element hinzufügen" > "Karte hinzufügen" und gesamten Layoutbereich mit der Maus auswählen
+* Menü "Element hinzufügen" > "Karte hinzufügen" und gesamten Layoutbereich mit der Maus auswählen (auf Zoom achten, gesamter weißer Bereich)
 * Es wird die gerade angezeigte Karte im Hauptfenster eingefügt
 * weitere Elemente wie Copyright, Lende, Maßstab hinzufügen
 
 ## PDF erzeugen
-* Menü "Layout" > "Als PDF exportieren"
+* Menü "Layout" > "Als PDF exportieren", Speichern
+* warten bis das Kartenbild wieder ercheint und grüne Bestätigung "Layout erfolgreich in ..."
+* PDF öffnen, Ergebnis kontrollieren
 
 
 
