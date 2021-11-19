@@ -1,6 +1,9 @@
 # Karte auswählen
 ## Layer auswählen
-* auf die richtige Reihenfolge achten der Layer achten
+* Im Browserfenster auswählen: "PostGIS" > "radwegplanung-muenchen" > "public" > "Radwegplanung-Muenchen" 
+![QGIS-radwegplnung-muenchen](https://github.com/MunichWays/QGIS/blob/main/QGIS-radwegplnung-muenchen.png)
+
+* Layer auswählen und auf die richtige Reihenfolge achten der Layer achten
 1. MunichWays RadlVorrang-Netz
 2. weiter Layer nach Bedarf, z.B. Barrieren
 3. Amtlicher Stadtplan (Graustufen) (in Farbe leider noch nicht verfügbar)
