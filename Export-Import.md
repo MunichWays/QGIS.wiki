@@ -1,9 +1,11 @@
 ### Layer aus QGIS exportieren
 
 #### QGIS Export
-- Wähle den Layer aus
+- wähle den Layer aus
 - gehe zu Layer - Speichern unter
 - wähle geojson
 
 #### Carto Import
-- in Carto importiert (new Dataset geojson)
+- gehe zu Data 
+- wähle "new Dataset"
+- geojson
