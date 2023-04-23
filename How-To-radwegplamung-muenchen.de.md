@@ -1,6 +1,12 @@
 
 # Kurzlinks zu bestimmten Ebenen
 
+## Syntax für den Aufruf bestimmter Layer 
+
+Die Website enthält zwischenzeitlich mehrere hundert Layer.
+
+Möchte man sie nur mit einzelnen Gruppen oder Layern aufrufen, muss man die Kurznamen (technische Idenifikation) der gewünschten Gruppen oder Layer beim Aufruf mit angeben.
+
 Einfaches Beispiel Ziel MunichWays und Ziel MOR: https://radwegplanung-muenchen.de/?l=G16,G20
 
 - Basis Url: https://radwegplanung-muenchen.de/ 
@@ -19,3 +25,9 @@ Beispiel mit abwählen per ! von bestimmten Unterebenen: IR III Planung: https:/
 [QGIS Web Client 2 Documentation (qwc2)](https://github.com/qgis/qwc2-demo-app/blob/master/doc/src/url_parameters.md)
 
 Dort steht auch, wie man auf einen bestimmten Punkt mit welcher Auflösung fokussieren kann, welche Transparenz, etc.
+
+## Layernamen finden
+
+Die aktuelle Zuordnung der Namen der Layergruppen und der einzelnen Layer zu den Kurznamen (Gxxx, und Lxxx) findet sich im nachfolgenden Abschnitt, der automatisch erzeugt wurde.
+
+[Zuordnung Layergruppen und einzelne Layer zu den Kurznamen](https://radwegplanung-muenchen.de/doc/build/html/TOC%20Layer.html)
