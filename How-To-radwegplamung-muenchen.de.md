@@ -10,7 +10,7 @@ Möchte man sie nur mit einzelnen Gruppen oder Layern aufrufen, muss man die Kur
 Einfaches Beispiel Ziel MunichWays und Ziel MOR: https://radwegplanung-muenchen.de/?l=G16,G20
 
 - Basis Url: https://radwegplanung-muenchen.de/ 
-- Paramter l = the layers in the map:  ?l= 
+- Paramter l (der Buchstabe L) = the layers in the map:  ?l= 
 - <layername>: Gruppe (Gnn) oder Ebene (Lnn) mit Kommar getrennt: G16,G20 oder L79,L81,L82
 
 Einen solchen Link kann man weitergeben - er bleibt stabil. Die Zuordnung von Gruppen- und Layernamen zu den Kurznamen wie L22 findet sich
