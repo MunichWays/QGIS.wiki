@@ -44,7 +44,7 @@ Tipp: Ebene "MunichWays Ist" immer als ausgeblendeten Layer mit angeben:
 Dadurch könnt ihr bei Bedarf die bewerteten Strecken von MunichWays nachträglich leicht einblenden.
 
 ## vorbereitete Beispiele
-* Nützliches und Barrieren (Luftpumpen): https://maps.radwegplanung-muenchen.de/?l=G7!,L169!,L170!,L171!,L172!,L184,L185!,G65!
+* Nützliches und Barrieren (Luftpumpen): https://maps.radwegplanung-muenchen.de/?l=G7!,L184,L185!,L169!,L170!,L171!,L172!,G65!
 
 **[Liste der Kurzlinks MunichWays](https://docs.google.com/spreadsheets/d/1Sxygzpn0i_KzKAxgQrIkWS9yLDRjfGgnavJl-vMbjKQ/edit?usp=sharing)**
 Am Ende der Liste sind die Beispiele aus radwegplanung-muenchen.de
