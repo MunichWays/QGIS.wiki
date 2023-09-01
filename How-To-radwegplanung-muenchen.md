@@ -1,5 +1,5 @@
 # Dokumentation Radwegplanung München
-https://radwegplanung-muenchen.de/doc/build/html/index.html
+Link zur Homepage: https://radwegplanung-muenchen.de
 
 # Kurzlinks zu bestimmten Ebenen
 
@@ -9,7 +9,7 @@ Die Website enthält zwischenzeitlich mehrere hundert Layer.
 
 Möchtest du nur einzelne Gruppen oder Layern aufrufen, muss man die Kurznamen (technische Idenifikation) der gewünschten Gruppen oder Layer beim Aufruf mit angeben.
 
-Einfaches Beispiel Ziel MunichWays und Ziel MOR: https://maps.radwegplanung-muenchen.de/?l=G16,G20
+Einfaches Beispiel Ziel MunichWays und Ziel MOR: **https://maps.radwegplanung-muenchen.de/?l=G16,G20**
 
 - Basis Url: https://maps.radwegplanung-muenchen.de/ 
 - Paramter l (der Buchstabe L) = the layers in the map:  ?l= 
@@ -20,7 +20,7 @@ in der [Dokumentation im Abschnitt 'Aufruf nur einzelner Layer'](https://maps.ra
 
 Man kann auch ganze Gruppen aufrufen (Gxxx), dann werden alle Layer dieser Gruppe eingeblendet. Einzelne Layer kann man durch Anhängen von '!' hinter den Layer ausblenden.
 
-Beispiel mit abwählen per ! von bestimmten Unterebenen: IR III Planung: https://maps.radwegplanung-muenchen.de/?l=G16,L59!,L60!,L61!,G20,L71!,L77!,L78!,L79!,L80!,L81!,L82!
+Beispiel mit abwählen per ! von bestimmten Unterebenen: IR III Planung: **https://maps.radwegplanung-muenchen.de/?l=G16,L59!,L60!,L61!,G20,L71!,L77!,L78!,L79!,L80!,L81!,L82!**
 
 
 [QGIS Web Client 2 Documentation (qwc2)](https://github.com/qgis/qwc2-demo-app/blob/master/doc/src/url_parameters.md)
@@ -38,5 +38,5 @@ MunichWays Ist mit LK ==> G7: ausgeblendet mitgeben: G7!
 
 ## vorbereitete Beispiele
 
-[Liste der Kurzlinks MunichWays](https://docs.google.com/spreadsheets/d/1Sxygzpn0i_KzKAxgQrIkWS9yLDRjfGgnavJl-vMbjKQ/edit?usp=sharing)
+**[Liste der Kurzlinks MunichWays](https://docs.google.com/spreadsheets/d/1Sxygzpn0i_KzKAxgQrIkWS9yLDRjfGgnavJl-vMbjKQ/edit?usp=sharing)**
 Am Ende der Liste sind die Beispiele aus radwegplanung-muenchen.de
