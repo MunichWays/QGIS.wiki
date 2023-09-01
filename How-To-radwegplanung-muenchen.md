@@ -1,5 +1,7 @@
 # Dokumentation Radwegplanung München
 Link zur Homepage: https://radwegplanung-muenchen.de
+* "Alle Layer" führt direkt zur [https://maps.radwegplanung-muenchen.de](Karte mit allen Ebenen)
+* Oben rechts bei "Karte & Werkzeuge" befindet sich die Ebenen Auswahl unter "Ebenen und Legende" 
 
 # Kurzlinks zu bestimmten Ebenen
 
@@ -47,6 +49,4 @@ Dadurch könnt ihr bei Bedarf die bewerteten Strecken von MunichWays nachträgli
 * Nützliches und Barrieren (Luftpumpen): [https://maps.radwegplanung-muenchen.de/?l=G7!,L184,L185!,L169!,L170!,L171!,L172!,G65!](https://maps.radwegplanung-muenchen.de/?l=G7!,L184,L185!,L169!,L170!,L171!,L172!,G65!)
 
 **[Liste der Kurzlinks MunichWays](https://docs.google.com/spreadsheets/d/1Sxygzpn0i_KzKAxgQrIkWS9yLDRjfGgnavJl-vMbjKQ/edit?usp=sharing)**
-Am Ende der Liste sind die Beispiele aus radwegplanung-muenchen.de
-
-Nützliches und Barrieren (Luftpumpen)	[https://maps.radwegplanung-muenchen.de/?l=G7!,L169!,L170!,L171!,L172!,L184,L185!,G65!](https://maps.radwegplanung-muenchen.de/?l=G7!,L169,L170!,L171,L172!,L184,L185,G65!)
+Am Ende der Liste sind die Beispiele aus radwegplanung-muenchen.de: [Kurzlinks MunichWays](https://docs.google.com/spreadsheets/d/1Sxygzpn0i_KzKAxgQrIkWS9yLDRjfGgnavJl-vMbjKQ/edit?usp=sharing)
