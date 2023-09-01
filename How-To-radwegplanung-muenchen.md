@@ -9,9 +9,9 @@ Die Website enthält zwischenzeitlich mehrere hundert Layer.
 
 Möchtest du nur einzelne Gruppen oder Layern aufrufen, muss man die Kurznamen (technische Idenifikation) der gewünschten Gruppen oder Layer beim Aufruf mit angeben.
 
-Einfaches Beispiel Ziel MunichWays und Ziel MOR: https://radwegplanung-muenchen.de/?l=G16,G20
+Einfaches Beispiel Ziel MunichWays und Ziel MOR: https://maps.radwegplanung-muenchen.de/?l=G16,G20
 
-- Basis Url: https://radwegplanung-muenchen.de/ 
+- Basis Url: https://maps.radwegplanung-muenchen.de/ 
 - Paramter l (der Buchstabe L) = the layers in the map:  ?l= 
 - <layername>: Gruppe (Gnn) oder Ebene (Lnn) mit Kommar getrennt: G16,G20 oder L79,L81,L82
 
