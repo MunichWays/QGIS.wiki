@@ -33,8 +33,11 @@ Die aktuelle Zuordnung der Namen der Layergruppen und der einzelnen Layer zu den
 
 [Zuordnung Layergruppen und einzelne Layer zu den Kurznamen](https://maps.radwegplanung-muenchen.de/doc/build/html/TOC%20Layer.html)
 
-Tipp: MunichWays Ist immer als ausgeblendeten Layer mit angeben:
-MunichWays Ist mit LK ==> G7: ausgeblendet mitgeben: G7!
+Einschränkung: solche Links enthalten nur die angegebenen Ebenen und ihr könnt später nicht einfach andere Ebenen hinzunehmen. Dazu müsstet ihr über die Hauptseite gehen, wo alle Ebenen angeboten werden. 
+
+Tipp: Ebene "MunichWays Ist" immer als ausgeblendeten Layer mit angeben:
+"MunichWays Ist" ==> G7: ausgeblendet mitgeben: G7!
+Dadurch könnt ihr bei Bedarf die bewerteten Strecken von MunichWays nachträglich leicht einblenden.
 
 ## vorbereitete Beispiele
 
