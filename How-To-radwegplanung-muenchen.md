@@ -29,14 +29,18 @@ Dort steht auch, wie man auf einen bestimmten Punkt mit welcher Auflösung fokus
 
 ## Layernamen finden
 
-Die aktuelle Zuordnung der Namen der Layergruppen und der einzelnen Layer zu den Kurznamen (Gxxx, und Lxxx) findet sich im nachfolgenden Abschnitt, der automatisch erzeugt wurde.
+Die aktuelle Zuordnung der Namen der Layergruppen und der einzelnen Layer zu den Kurznamen (Gxxx, und Lxxx) findet ihr auf dieser Seite, die automatisch aktualisiert wird:
 
-[Zuordnung Layergruppen und einzelne Layer zu den Kurznamen](https://maps.radwegplanung-muenchen.de/doc/build/html/TOC%20Layer.html)
+* [Zuordnung Layergruppen und einzelne Layer zu den Kurznamen](https://maps.radwegplanung-muenchen.de/doc/build/html/TOC%20Layer.html)
 
-Einschränkung: solche Links enthalten nur die angegebenen Ebenen und ihr könnt später nicht einfach andere Ebenen hinzunehmen. Dazu müsstet ihr über die Hauptseite gehen, wo alle Ebenen angeboten werden. 
+## Einschränkung
+Solche Links enthalten nur die angegebenen Ebenen und ihr könnt später nicht einfach andere Ebenen hinzunehmen. Dazu müsstet ihr über die Hauptseite gehen, wo alle Ebenen angeboten werden. 
 
 Tipp: Ebene "MunichWays Ist" immer als ausgeblendeten Layer mit angeben:
-"MunichWays Ist" ==> G7: ausgeblendet mitgeben: G7!
+* Layer Kürzel: "MunichWays Ist mit LK (Landkreis)" ==> G7
+* ausgeblendet mitgeben: **G7!**
+* Beispiel Radverkehrsmodellierung 2019: https://maps.radwegplanung-muenchen.de/?l=G7!,L195,L352!
+
 Dadurch könnt ihr bei Bedarf die bewerteten Strecken von MunichWays nachträglich leicht einblenden.
 
 ## vorbereitete Beispiele
