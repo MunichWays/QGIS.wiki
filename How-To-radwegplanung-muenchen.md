@@ -1,6 +1,6 @@
 # Dokumentation Radwegplanung München
 Link zur Homepage: https://radwegplanung-muenchen.de
-* "Alle Layer" führt direkt zur [https://maps.radwegplanung-muenchen.de](Karte mit allen Ebenen)
+* "Alle Layer" führt direkt zur [Karte mit allen Ebenen](https://maps.radwegplanung-muenchen.de)
 * Oben rechts bei "Karte & Werkzeuge" befindet sich die Ebenen Auswahl unter "Ebenen und Legende" 
 
 # Kurzlinks zu bestimmten Ebenen
