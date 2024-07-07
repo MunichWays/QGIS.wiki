@@ -36,6 +36,8 @@ Die aktuelle Zuordnung der Namen der Layergruppen und der einzelnen Layer zu den
 ## Einschränkung
 Solche Links enthalten nur die angegebenen Ebenen und ihr könnt später nicht einfach andere Ebenen hinzunehmen. Dazu müsstet ihr über die Hauptseite gehen, wo alle Ebenen angeboten werden. 
 
+## Tipps
+
 Tipp: Ebene "MunichWays Ist" immer als ausgeblendeten Layer mit angeben:
 * Layer Kürzel: "MunichWays Ist mit LK (Landkreis)" "Alle Strecken..." ==> G10
 * ausgeblendet mitgeben: **G10!**
