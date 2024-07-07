@@ -7,9 +7,7 @@ Link zur Homepage: https://radwegplanung-muenchen.de
 
 ## Syntax für den Aufruf bestimmter Layer 
 
-Die Website enthält zwischenzeitlich mehrere hundert Layer.
-
-Möchtest du nur einzelne Gruppen oder Layern aufrufen, muss man die Kurznamen (technische Idenifikation) der gewünschten Gruppen oder Layer beim Aufruf mit angeben.
+Die Website enthält mehrere hundert Layer. Möchtest du nur einzelne Gruppen oder Layer aufrufen, muss man die Kurznamen (technische Idenifikation) der gewünschten Gruppen oder Layer beim Aufruf mit angeben.
 
 Einfaches Beispiel Ziel MunichWays und Ziel MOR: **https://maps.radwegplanung-muenchen.de/?l=G16,G20**
 
@@ -45,6 +43,8 @@ Tipp: Ebene "MunichWays Ist" immer als ausgeblendeten Layer mit angeben:
 
 Dadurch könnt ihr bei Bedarf die bewerteten Strecken von MunichWays nachträglich leicht einblenden.
 
+Tipp2: Stadtbezirke einzeln: L323 
+
 ## vorbereitete Beispiele
 * Nützliches und Barrieren (Luftpumpen): [https://maps.radwegplanung-muenchen.de/?l=G7!,L184,L185!,L169!,L170!,L171!,L172!,G65!](https://maps.radwegplanung-muenchen.de/?l=G7!,L184,L185!,L169!,L170!,L171!,L172!,G65!)
 
@@ -54,4 +54,4 @@ Am Ende der Liste sind die Beispiele aus radwegplanung-muenchen.de: [Kurzlinks M
 - Radvorrangnetz mit IR III Stand 16.05.2024 : https://maps.radwegplanung-muenchen.de/?l=L384!,L385,L387,L388,L390,L393
 - Radverkehrsmodellierung 2019 | https://maps.radwegplanung-muenchen.de/?l=G7!,L195,L352!
 - Nützliches und Barrieren (Luftpumpen) | https://maps.radwegplanung-muenchen.de/?l=G7!,L184,L185!,L169!,L170!,L171!,L172!,G65!
-- Tempo 30 und Kitas/Schulen | https://maps.radwegplanung-muenchen.de/?l=G10!,L109,L203,L209,L113,L210,L110,L225
+- Tempo 30 und Kitas/Schulen | https://maps.radwegplanung-muenchen.de/?l=G10!,L109,L203,L209,L113,L210,L110,L225,L323 
