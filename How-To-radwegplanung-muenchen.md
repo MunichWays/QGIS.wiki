@@ -39,8 +39,8 @@ Die aktuelle Zuordnung der Namen der Layergruppen und der einzelnen Layer zu den
 Solche Links enthalten nur die angegebenen Ebenen und ihr könnt später nicht einfach andere Ebenen hinzunehmen. Dazu müsstet ihr über die Hauptseite gehen, wo alle Ebenen angeboten werden. 
 
 Tipp: Ebene "MunichWays Ist" immer als ausgeblendeten Layer mit angeben:
-* Layer Kürzel: "MunichWays Ist mit LK (Landkreis)" ==> G7
-* ausgeblendet mitgeben: **G7!**
+* Layer Kürzel: "MunichWays Ist mit LK (Landkreis)" "Alle Strecken..." ==> G10
+* ausgeblendet mitgeben: **G10!**
 * Beispiel Radverkehrsmodellierung 2019: https://maps.radwegplanung-muenchen.de/?l=G7!,L195,L352!
 
 Dadurch könnt ihr bei Bedarf die bewerteten Strecken von MunichWays nachträglich leicht einblenden.
@@ -50,3 +50,8 @@ Dadurch könnt ihr bei Bedarf die bewerteten Strecken von MunichWays nachträgli
 
 **[Liste der Kurzlinks MunichWays](https://docs.google.com/spreadsheets/d/1Sxygzpn0i_KzKAxgQrIkWS9yLDRjfGgnavJl-vMbjKQ/edit?usp=sharing)**
 Am Ende der Liste sind die Beispiele aus radwegplanung-muenchen.de: [Kurzlinks MunichWays](https://docs.google.com/spreadsheets/d/1Sxygzpn0i_KzKAxgQrIkWS9yLDRjfGgnavJl-vMbjKQ/edit?usp=sharing)
+
+- Radvorrangnetz mit IR III Stand 16.05.2024 : https://maps.radwegplanung-muenchen.de/?l=L384!,L385,L387,L388,L390,L393
+- Radverkehrsmodellierung 2019 | https://maps.radwegplanung-muenchen.de/?l=G7!,L195,L352!
+- Nützliches und Barrieren (Luftpumpen) | https://maps.radwegplanung-muenchen.de/?l=G7!,L184,L185!,L169!,L170!,L171!,L172!,G65!
+- Tempo 30 und Kitas/Schulen | https://maps.radwegplanung-muenchen.de/?l=G10!,L109,L203,L209,L113,L210,L110,L225
